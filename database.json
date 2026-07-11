@@ -1,0 +1,81 @@
+{
+  "movies": [
+    {
+      "id": "m1",
+      "title": "Inception",
+      "releaseDate": "2010-07-16",
+      "runtimeMinutes": 148,
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+      "posterUrl": "/assets/posters/inception.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/8hP9D6kZseM",
+      "director": "Christopher Nolan",
+      "contentRating": "PG-13",
+      "boxOfficeRevenue": 839000000,
+      "genreIds": ["g1", "g3"],
+      "productionCompanyIds": ["p1", "p2"]
+    },
+    {
+      "id": "m2",
+      "title": "The Matrix",
+      "releaseDate": "1999-03-31",
+      "runtimeMinutes": 136,
+      "description": "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.",
+      "posterUrl": "/assets/posters/matrix.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/vKQi3bBA1y8",
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "contentRating": "R",
+      "boxOfficeRevenue": 467000000,
+      "genreIds": ["g1", "g3"],
+      "productionCompanyIds": ["p3"]
+    }
+  ],
+  "genres": [
+    { "id": "g1", "name": "Action" },
+    { "id": "g2", "name": "Drama" },
+    { "id": "g3", "name": "Sci-Fi" },
+    { "id": "g4", "name": "Thriller" }
+  ],
+  "productionCompanies": [
+    { "id": "p1", "name": "Legendary Entertainment", "country": "USA" },
+    { "id": "p2", "name": "Syncopy", "country": "UK" },
+    { "id": "p3", "name": "Village Roadshow Pictures", "country": "Australia" }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "movieId": "m1",
+      "userId": "u1",
+      "rating": 9,
+      "text": "A mind-bending masterpiece that holds up years later.",
+      "createdAt": "2026-06-15T14:32:00Z"
+    },
+    {
+      "id": "r2",
+      "movieId": "m1",
+      "userId": "u2",
+      "rating": 10,
+      "text": "Visually stunning.",
+      "createdAt": "2026-07-02T09:15:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "username": "cinephile99",
+      "avatarUrl": "/assets/avatars/u1.jpg"
+    },
+    {
+      "id": "u2",
+      "username": "movieninja",
+      "avatarUrl": "/assets/avatars/u2.jpg"
+    }
+  ],
+  "castMembers": [
+    { "id": "c1", "name": "Leonardo DiCaprio", "photoUrl": "/assets/cast/leo.jpg" },
+    { "id": "c2", "name": "Keanu Reeves", "photoUrl": "/assets/cast/keanu.jpg" }
+  ],
+  "movieCast": [
+    { "id": "mc1", "movieId": "m1", "castMemberId": "c1", "role": "Dom Cobb" },
+    { "id": "mc2", "movieId": "m2", "castMemberId": "c2", "role": "Neo" }
+  ]
+}
