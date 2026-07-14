@@ -1,6 +1,6 @@
 import { cn } from "../../utils/cn";
 
-export function Form({ onSubmit, children, className = '', ...props }) {
+export default function Form({ onSubmit, children, className = '', ...props }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (onSubmit) {

@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom';
 import { cn } from '../../utils/cn';
 import { IoClose } from "react-icons/io5";
 
-export function Modal({ isOpen, onClose, title, children, className }) {
+export default function Modal({ isOpen, onClose, title, children, className }) {
   // Prevent scrolling on the background page when the modal is open
   useEffect(() => {
     if (isOpen) {

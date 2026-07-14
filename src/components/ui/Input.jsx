@@ -1,7 +1,7 @@
 import { forwardRef, useId } from 'react';
 import { cn } from '../../utils/cn';
 
-export const Input = forwardRef(({ 
+const Input = forwardRef(({ 
   label, 
   error, 
   className = '', 
@@ -44,3 +44,5 @@ export const Input = forwardRef(({
 });
 
 Input.displayName = 'Input';
+
+export default Input

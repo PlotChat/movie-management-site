@@ -1,7 +1,7 @@
 import { forwardRef } from 'react';
 import { cn } from '../../utils/cn';
 
-export const Button = forwardRef(({ 
+const Button = forwardRef(({ 
   children, 
   type = 'button', 
   variant = 'primary', 
@@ -29,3 +29,5 @@ export const Button = forwardRef(({
 });
 
 Button.displayName = 'Button';
+
+export default Button;

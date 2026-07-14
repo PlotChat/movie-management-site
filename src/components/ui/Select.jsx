@@ -1,7 +1,7 @@
 import { forwardRef, useId } from 'react';
 import { cn } from '../../utils/cn';
 
-export const Select = forwardRef(({ 
+const Select = forwardRef(({ 
   label, 
   error, 
   options = [], 
@@ -61,3 +61,5 @@ export const Select = forwardRef(({
 });
 
 Select.displayName = 'Select';
+
+export default Select
