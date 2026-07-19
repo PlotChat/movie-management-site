@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
 
 /* Design Tokens & Variables */
@@ -11,90 +11,74 @@
   /* =========================================
    1. BASE COLORS (PRIMITIVES)
 ========================================= */
-  --color-white: #f7f7ff;
-  --color-white-subtle: #e4e4eb;
-  --color-black: #070600;
+  --color-white: #ffffff;
+  --color-black-subtle: #5F5F5F;
+  --color-black: #0A0908;
 
   /* =========================================
-   GREEN (Olive/Forest)
-   Base: --color-green-800
-========================================= */
-  --color-green-200: #c5d5c1;
-  --color-green-300: #9ebc98;
-  --color-green-400: #749d6c;
-  --color-green-500: #528049;
-  --color-green-600: #3f6537;
-  --color-green-700: #34502f;
-  --color-green-800: #283c1d; /* Original */
-  --color-green-900: #23341b;
-  --color-green-950: #111d0c;
-
-  /* =========================================
-   RED (Crimson/Burgundy)
+   RED (Rosewood)
    Base: --color-red-700
 ========================================= */
-  --color-red-200: #f5c6d9;
-  --color-red-300: #efa1bf;
-  --color-red-400: #e4709d;
-  --color-red-500: #d4437a;
-  --color-red-600: #bc285e;
-  --color-red-700: #9e1946; /* Original */
-  --color-red-800: #83173c;
-  --color-red-900: #701736;
-  --color-red-950: #3f091b;
+  --color-red-200: #faccdb;
+  --color-red-300: #f49ab6;
+  --color-red-400: #ef6792;
+  --color-red-500: #e9356e;
+  --color-red-600: #da1757;
+  --color-red-700: #CA054D; /* Original */
+  --color-red-800: #a2043e;
+  --color-red-900: #79032e;
+  --color-red-950: #51021f;
 
   /* =========================================
    YELLOW (Warm Gold)
-   Base: --color-yellow-400
+   Base: --color-yellow-700
 ========================================= */
-  --color-yellow-200: #f0d099;
-  --color-yellow-300: #e8b463;
-  --color-yellow-400: #edae49; /* Original */
-  --color-yellow-500: #e18f23;
-  --color-yellow-600: #ca6c18;
-  --color-yellow-700: #a74d15;
-  --color-yellow-800: #863e17;
-  --color-yellow-900: #6c3316;
-  --color-yellow-950: #3d1908;
+  --color-yellow-200: #fbe9d2;
+  --color-yellow-300: #f8dfb9;
+  --color-yellow-400: #f6d59f;
+  --color-yellow-500: #f3c983;
+  --color-yellow-600: #f0bc67;
+  --color-yellow-700: #edae49; /* Original */
+  --color-yellow-800: #d4932d;
+  --color-yellow-900: #a7711f;
+  --color-yellow-950: #7b5113;
 
   /* =========================================
    BLUE (Muted Teal)
-   Base: --color-blue-500
+   Base: --color-blue-700
 ========================================= */
-  --color-blue-200: #b6dfe1;
-  --color-blue-300: #88c8cb;
-  --color-blue-400: #63aeb1;
-  --color-blue-500: #56a3a6; /* Original */
-  --color-blue-600: #458589;
-  --color-blue-700: #396a6e;
-  --color-blue-800: #315659;
-  --color-blue-900: #2b494b;
-  --color-blue-950: #172e30;
+  --color-blue-200: #cfe5e7;
+  --color-blue-300: #b5d8da;
+  --color-blue-400: #9bcace;
+  --color-blue-500: #81bdc0;
+  --color-blue-600: #68afb2;
+  --color-blue-700: #56a3a6; /* Original */
+  --color-blue-800: #428285;
+  --color-blue-900: #305f61;
+  --color-blue-950: #1d3c3d;
 
   /* =========================================
    2. SEMANTIC COLORS
 ========================================= */
-  --color-bg-primary: var(--color-green-800);
-  --color-bg-base: var(--color-white);
-  --color-bg-surface: var(--color-white-subtle);
+  --color-origin: var(--color-black);
+  --color-text-origin: var(--color-white);
+  --color-origin-subtle: var(--color-black-subtle);
 
-  --color-bg-success: var(--color-green-500);
+  --color-success: var(--color-emerald-400);
   --color-text-success: var(--color-white);
 
-  --color-bg-warning: var(--color-yellow-600);
+  --color-primary: var(--color-blue-700);
+  --color-text-primary: var(--color-white);
+
+  --color-warning: var(--color-yellow-700);
   --color-text-warning: var(--color-white);
 
-  --color-bg-error: var(--color-red-600);
+  --color-error: var(--color-red-500);
   --color-text-error: var(--color-white);
-
-  --color-interactive: var(--color-green-500);
-  --color-interactive-hover: var(--color-green-300);
-
-  --color-border: var(--color-white-subtle);
 
   /* =========================================
    3. TYPOGRAPHY
 ========================================= */
-  --font-main: "Varela Round", system-ui, sans-serif;
-  --font-sans: "Varela Round", system-ui, sans-serif;
+  --font-main: "Jost", system-ui, sans-serif;
+  --font-sans: "Jost", system-ui, sans-serif;
 }

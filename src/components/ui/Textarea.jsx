@@ -14,7 +14,7 @@ export default function Textarea({ label, error, className, id, ...props }) {
       <textarea
         id={textareaId}
         className={cn(
-          'min-h-24 w-full rounded-md border px-3 py-2 text-sm outline-none transition placeholder:text-gray-500 focus:border-gray-600',
+          ' text-white w-full rounded-md border px-3 py-2 text-sm outline-none transition placeholder:text-gray-500 focus:border-2',
           hasError && 'border-red-500 focus:border-red-500',
           className,
         )}

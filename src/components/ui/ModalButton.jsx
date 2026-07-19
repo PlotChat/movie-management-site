@@ -1,12 +1,14 @@
 import { useState } from "react";
-import { Button } from "./Button";
-import { Modal } from "./Modal";
+import Button from "./Button";
+import Modal from "./Modal";
 import { cn } from "../../utils/cn";
 import { IoWarningOutline } from "react-icons/io5";
+import Badge from "./Badge";
 
 const ModalButton = ({
 	isLoading,
 	buttonClasses,
+	buttonProps,
 	buttonDisabled,
 	modalClasses,
 	modalTitle,
@@ -28,6 +30,7 @@ const ModalButton = ({
 				disabled={buttonDisabled}
 				className={cn(buttonClasses)}
 				onClick={() => setIsModalOpen(true)}
+				{...buttonProps}
 			>
 				{buttonLabel}
 			</Button>
@@ -38,14 +41,12 @@ const ModalButton = ({
 				onClose={handleClose}
 			>
 				{formError && (
-					<div
-						className={cn(
-							"flex -mt-5 mb-4 items-center gap-2 py-2 px-3 border-amber-400 border rounded-2xl text-text-warning bg-bg-warning",
-						)}
+					<Badge
+						variant={"warning"}
 					>
 						<IoWarningOutline className="-mb-0.5"></IoWarningOutline>
 						{formError}
-					</div>
+					</Badge>
 				)}
 
 				{/* Enables children to be able to close the parent */}

@@ -1,188 +1,137 @@
-import { NavLink, useNavigate } from 'react-router-dom';
-import { Container } from './Container';
+import { NavLink, useNavigate } from "react-router";
+import { Container } from "./Container";
 import { AuthContext } from "../../context/AuthContext";
-import { useContext, useEffect, useState } from 'react';
-import { Button } from '../ui/Button';
+import { useContext, useState } from "react";
 import { HiMenuAlt3 } from "react-icons/hi";
-import { cn } from '../../utils/cn';
+import Button from "../ui/Button";
+import { cn } from "../../utils/cn";
 import { RxCross1 } from "react-icons/rx";
-import { RiPlantFill } from "react-icons/ri";
-
-const linkClass = ({ isActive }) =>
-  `text-sm font-medium transition-colors ${isActive ? 'text-interactive' : 'text-black hover:text-interactive'
-  }`;
+import { FaMoon } from "react-icons/fa";
 
 const navItemsByRole = {
-  anonymous: [
-    { label: 'Home', to: '/' },
-    { label: 'Catalog', to: '/catalog' },
-    { label: 'Login', to: '/login' },
-    { label: 'Register', to: '/register' },
-    { label: 'Blog', to: '/blogs' },
-  ],
-  CUSTOMER: [
-    { label: 'Home', to: '/' },
-    { label: 'Catalog', to: '/catalog' },
-    { label: 'Yêu thích', to: '/wishlist' },
-    { label: 'Profile', to: '/profile' },
-    { label: 'Orders', to: '/orders' },
-    { label: 'Tickets', to: '/tickets/' },
-    { label: 'Blog', to: '/blogs' },
-  ],
-  MANAGER: [
-    { label: 'Home', to: '/' },
-    { label: 'Manage', to: '/manage' },
-    { label: 'Orders', to: '/orders' },
-    { label: 'Statistics', to: '/statistic' },
-    { label: 'Profile', to: '/profile' },
-    { label: 'Blog', to: '/blogs' },
-  ],
-  SUPPORT_AGENT: [
-    { label: 'Home', to: '/' },
-    { label: 'Tickets', to: '/tickets/' },
-    { label: 'Orders', to: '/orders' },
-    { label: 'Profile', to: '/profile' },
-  ],
-  SHIPPER: [
-    { label: 'Home', to: '/' },
-    { label: 'Orders', to: '/orders' },
-    { label: 'Profile', to: '/profile' },
-  ],
-  SYSTEM_ADMIN: [
-    { label: 'Home', to: '/' },
-    { label: 'User Management', to: '/admin/users' },
-    { label: 'Manage', to: '/manage' },
-    { label: 'Orders', to: '/orders' },
-    { label: 'Profile', to: '/profile' },
-  ],
+	anonymous: [
+		{ label: "Home", to: "/" },
+		{ label: "Movies", to: "/movies" },
+		{ label: "Login", to: "/login" },
+		{ label: "Register", to: "/register" },
+	],
+	CUSTOMER: [
+		{ label: "Home", to: "/" },
+		{ label: "Movies", to: "/movies" },
+		{ label: "Profile", to: "/profile" },
+	],
+	MANAGER: [
+		{ label: "Home", to: "/" },
+		{ label: "Manage", to: "/manage" },
+	],
 };
 
-export function Header({ className = '', ...props }) {
-  const { user, logout } = useContext(AuthContext);
-  const role = user?.roleName ?? user?.role;
-  const navItems = navItemsByRole[role] ?? navItemsByRole.anonymous;
-  const [cartCount, setCartCount] = useState(0);
+export function Header({ className = "", ...props }) {
+	const { user, logout } = useContext(AuthContext);
+	const role = user?.roleName ?? user?.role;
+	const navItems = navItemsByRole[role] ?? navItemsByRole.anonymous;
 
-  useEffect(() => {
-    if (role !== 'CUSTOMER') return;
+	const navigate = useNavigate();
 
-  let cancelled = false;
+	const [isNavOpen, setIsNavOpen] = useState(false);
 
-  const loadCartCount = async () => {
-    try {
-      const response = await fetch('/api/cart', {
-        credentials: 'include',
-      });
+	return (
+		<header
+			className={`bg-origin text-text-origin border-b border-origin-subtle sticky top-0 z-50 ${className}`}
+			{...props}
+		>
+			<Container className="flex items-center justify-between h-16 gap-4">
+				<div
+					className="flex items-center gap-2 font-bold text-lg select-none cursor-pointer"
+					onClick={() => navigate("/")}
+				>
+					<FaMoon></FaMoon>
+					<span>Movies</span>
+				</div>
 
-      if (!response.ok) {
-        setCartCount(0);
-        return;
-      }
+				<nav className="hidden lg:flex gap-5">
+					{navItems.map((item) => (
+						<NavLink
+							key={item.to}
+							to={item.to}
+							className={<Button variant="underlink"></Button>}
+							end={item.to === "/"}
+						>
+							{item.label}
+						</NavLink>
+					))}
+				</nav>
 
-      const cart = await response.json();
-      const totalQuantity =
-        cart.items?.reduce((sum, item) => sum + Number(item.quantity ?? 0), 0) ?? 0;
+				{user && (
+					<div className="flex items-center gap-3">
+						<span className="text-sm text-stone-600 hidden sm:block">
+							<Button variant="none" onClick={() => navigate("/profile")}>
+								{user.fullName ?? user.email}
+							</Button>
+						</span>
+						<button
+							onClick={logout}
+							className="hidden sm:block cursor-pointer text-sm font-medium px-3 py-1.5 rounded-lg border border-stone-300 text-stone-600 hover:bg-red-50 hover:text-red-600 hover:border-red-300 transition-colors"
+						>
+							Logout
+						</button>
+					</div>
+				)}
 
-      if (!cancelled) {
-        setCartCount(totalQuantity);
-      }
-    } catch {
-      if (!cancelled) {
-        setCartCount(0);
-      }
-    }
-  };
+				<Button
+					variant="none"
+					className="text-lg lg:hidden inline-block hover:border-white border border-origin p-2 rounded-md"
+					onClick={() => setIsNavOpen(true)}
+				>
+					<HiMenuAlt3 />
+				</Button>
 
-  loadCartCount();
+				<div
+					className={cn(
+						"text-text-origin fixed h-screen w-screen top-0 bottom-0 overflow-y-scroll",
+						"bg-bg-surface/70 backdrop-blur-sm transition-[left] duration-300",
+						isNavOpen ? "left-0" : "left-full",
+					)}
+				>
+					<div className="flex flex-col p-10 mt-5 gap-2 max-w-125 m-auto relative">
+						{navItems.map((item) => (
+							<NavLink
+								key={item.to}
+								to={item.to}
+								className={({ isActive }) =>
+									cn(
+										"cursor-pointer items-center justify-center text-lg font-medium outline-none text-nowrap",
+										"bg-origin my-1.5 ps-3 pr-1.5 text-text-origin transition-colors duration-300 border-l-3",
+										isActive
+											? "border-l-white"
+											: "border-l-transparent hover:border-l-white",
+									)
+								}
+								onClick={() => setIsNavOpen(false)}
+								end={item.to === "/"}
+							>
+								{item.label}
+							</NavLink>
+						))}
 
-  window.addEventListener('cart-updated', loadCartCount);
-
-  return () => {
-    cancelled = true;
-    window.removeEventListener('cart-updated', loadCartCount);
-  };
-}, [role]);
-
-  const navigate = useNavigate();
-
-  const [isNavOpen, setIsNavOpen] = useState(false);
-
-  return (
-    <header
-      className={`bg-bg-base border-b border-border sticky top-0 z-50 ${className}`}
-      {...props}
-    >
-      <Container className="flex items-center justify-between h-16 gap-4">
-        <div className="flex items-center gap-1 font-bold text-lg select-none cursor-pointer" onClick={() => navigate("/")}>
-          <RiPlantFill className='text-xl -mt-0.5 text-green-500'></RiPlantFill>
-          <span className='text-green-600'>Greenshop</span>
-        </div>
-
-        <nav className="hidden lg:flex gap-5">
-          {navItems.map((item) => (
-            <NavLink key={item.to} to={item.to} className={linkClass} end={item.to === '/'}>
-              {item.label}
-            </NavLink>
-          ))}
-        </nav>
-
-        {user && (
-          <div className="flex items-center gap-3">
-              {role === 'CUSTOMER' && (
-      <NavLink
-        to="/cart"
-        className="text-sm font-medium px-3 py-1.5 rounded-lg border border-stone-300 text-stone-600 hover:bg-green-50 hover:text-interactive hover:border-interactive transition-colors"
-      >
-         Giỏ hàng{cartCount > 0 ? ` (${cartCount})` : ''}
-      </NavLink>
-    )}
-            <span className="text-sm text-stone-600 hidden sm:block">
-              {user.fullName ?? user.email}
-            </span>
-            <button
-              onClick={logout}
-              className="hidden sm:block cursor-pointer text-sm font-medium px-3 py-1.5 rounded-lg border border-stone-300 text-stone-600 hover:bg-red-50 hover:text-red-600 hover:border-red-300 transition-colors"
-            >
-              Logout
-            </button>
-
-          </div>
-        )}
-
-        <Button className="text-lg lg:hidden inline-block" onClick={() => setIsNavOpen(true)}>
-          <HiMenuAlt3 />
-        </Button>
-
-        <div className={cn("fixed h-screen w-screen left-full top-0 bottom-0 overflow-y-scroll",
-          "bg-bg-surface/70 backdrop-blur-sm transition-[left] duration-300",
-          { "left-0": isNavOpen })}
-        >
-          <div className="flex text-green-600 flex-col p-10 mt-5 gap-2 max-w-125 m-auto relative">
-            {navItems.map((item) => (
-              <NavLink key={item.to} to={item.to} className={cn(linkClass, "p-5 text-left hover:translate-x-2 text-3xl hover:w-full duration-400")} onClick={() => setIsNavOpen(false)} end={item.to === '/'}>
-                {item.label}
-              </NavLink>
-            ))}
-
-            {user && (
-              <div className="ps-5 text-green-700 mt-2 flex flex-col items-start gap-3">
-                <span className="text-2xl text-stone-600">
-                  {user.fullName ?? user.email}
-                </span>
-                <button
-                  onClick={logout}
-                  className="cursor-pointer text-2xl font-medium px-3 py-1.5 rounded-lg border-2 border-stone-400 text-stone-600 hover:bg-red-50 hover:text-red-600 hover:border-red-300 transition-colors"
-                >
-                  Logout
-                </button>
-              </div>
-            )}
-            <Button className="all-revert hover:bg-green-300/50 bg-transparent cursor-pointer p-3 absolute top-0 right-5" onClick={() => setIsNavOpen(false)}>
-              <RxCross1 className="text-3xl text-black" />
-            </Button>
-          </div>
-        </div>
-      </Container>
-    </header>
-  );
+						{user && (
+							<div className="ps-5 mt-10 flex flex-col items-start gap-3">
+								<span className="text-base text-text-origin">
+									{user.fullName ?? user.email}
+								</span>
+								<Button variant="primary" className="text-sm" onClick={logout}>Logout</Button>
+							</div>
+						)}
+						<Button
+							variant="none"
+							className="hover:border-origin p-2 aspect-square bg-transparent cursor-pointer absolute top-2 right-5"
+							onClick={() => setIsNavOpen(false)}
+						>
+							<RxCross1 className="text-xl text-text-origin" />
+						</Button>
+					</div>
+				</div>
+			</Container>
+		</header>
+	);
 }

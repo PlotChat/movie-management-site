@@ -20,17 +20,17 @@ export default function Modal({ isOpen, onClose, title, children, className }) {
 
   return createPortal(
     // The dark background overlay
-    <div onClick={onClose} className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm">
+    <div onClick={onClose} className="h-screen w-screen fixed inset-0 z-9999 flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm">
       
       {/* Modal box */}
       <div 
         onClick={(e) => e.stopPropagation()}
-        className={cn("bg-bg-surface w-full max-w-md rounded-xl shadow-xl border border-border overflow-hidden flex flex-col overflow-y-scroll min-h-30 max-h-[80vh] min-w-[40vw]", className)}
+        className={cn("bg-bg-surface w-full max-w-100 rounded-md shadow-xl border border-white overflow-hidden flex flex-col overflow-y-scroll min-h-30 max-h-[80vh] min-w-[40vw]", className)}
         role="dialog" 
         aria-modal="true"
       >
         {/* Modal Header */}
-        <div className="justify-between sticky flex items-center py-7 px-8 border-b bg-green-500 border-border top-0 z-61">
+        <div className="justify-between sticky flex items-center py-7 px-8 border-b border-white top-0 z-61">
           <h2 className="text-xl font-semibold text-white relative">
             {title}
           </h2>
@@ -38,7 +38,7 @@ export default function Modal({ isOpen, onClose, title, children, className }) {
           {/* Close button */}
           <button 
             onClick={onClose}
-            className="text-white text-4xl hover:opacity-100 transition-opacity p-1 cursor-pointer rounded-md hover:bg-white/20"
+            className="text-white text-4xl hover:opacity-100 transition-opacity p-1 cursor-pointer hover:bg-white/20"
             aria-label="Close"
           >
             <IoClose></IoClose>
