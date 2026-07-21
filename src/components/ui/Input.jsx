@@ -4,7 +4,8 @@ import { cn } from '../../utils/cn';
 const Input = forwardRef(({ 
   label, 
   error, 
-  className = '', 
+  className = '',
+  inputClasses, 
   ...props 
 }, ref) => {
   const generatedId = useId();
@@ -27,11 +28,11 @@ const Input = forwardRef(({
         aria-describedby={error ? errorId : undefined}
         className={cn(`
           w-full px-3 py-2 border rounded-md outline-none transition-colors
-          bg-base text-white border-base-subtle
+          bg-origin text-origin text-base border-base-subtle
           focus-visible:border-interactive focus-visible:ring-1 focus-visible:ring-interactive
           disabled:opacity-50 disabled:cursor-not-allowed
           ${error ? 'border-bg-error focus-visible:border-bg-error focus-visible:ring-bg-error' : ''}
-        `)}
+        `, inputClasses)}
       />
       
       {error && (

@@ -1,44 +1,362 @@
 {
   "movies": [
     {
-      "id": "m1",
       "title": "Inception",
       "releaseDate": "2010-07-16",
       "runtimeMinutes": 148,
       "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
-      "posterUrl": "/assets/posters/inception.jpg",
-      "trailerUrl": "https://www.youtube.com/embed/8hP9D6kZseM",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/YoHD9XEInc0",
       "director": "Christopher Nolan",
       "contentRating": "PG-13",
-      "boxOfficeRevenue": 839000000,
-      "genreIds": ["g1", "g3"],
-      "productionCompanyIds": ["p1", "p2"]
+      "boxOfficeRevenue": 836800000,
+      "categoryIds": [
+        "g1",
+        "g3",
+        "g4"
+      ],
+      "productionCompanyIds": [
+        "p1"
+      ],
+      "status": "drafted",
+      "id": "m1"
     },
     {
-      "id": "m2",
       "title": "The Matrix",
       "releaseDate": "1999-03-31",
       "runtimeMinutes": 136,
       "description": "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.",
-      "posterUrl": "/assets/posters/matrix.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
       "trailerUrl": "https://www.youtube.com/embed/vKQi3bBA1y8",
       "director": "Lana Wachowski, Lilly Wachowski",
       "contentRating": "R",
       "boxOfficeRevenue": 467000000,
-      "genreIds": ["g1", "g3"],
-      "productionCompanyIds": ["p3"]
+      "categoryIds": [
+        "g1",
+        "g3"
+      ],
+      "productionCompanyIds": [
+        "p3"
+      ],
+      "status": "published",
+      "id": "m2"
+    },
+    {
+      "title": "Interstellar",
+      "releaseDate": "2014-11-07",
+      "runtimeMinutes": 169,
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/zSWdZVtXT7E",
+      "director": "Christopher Nolan",
+      "contentRating": "PG-13",
+      "boxOfficeRevenue": 701800000,
+      "categoryIds": [
+        "g2",
+        "g3"
+      ],
+      "productionCompanyIds": [
+        "p1",
+        "p3"
+      ],
+      "status": "published",
+      "id": "m3"
+    },
+    {
+      "title": "The Dark Knight",
+      "releaseDate": "2008-07-18",
+      "runtimeMinutes": 152,
+      "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/EXeTwQWrcwY",
+      "director": "Christopher Nolan",
+      "contentRating": "PG-13",
+      "boxOfficeRevenue": 1004900000,
+      "categoryIds": [
+        "g1",
+        "g2",
+        "g4"
+      ],
+      "productionCompanyIds": [
+        "p3"
+      ],
+      "status": "published",
+      "id": "m4"
+    },
+    {
+      "title": "Pulp Fiction",
+      "releaseDate": "1994-10-14",
+      "runtimeMinutes": 154,
+      "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/s7EdQ4FqbhY",
+      "director": "Quentin Tarantino",
+      "contentRating": "R",
+      "boxOfficeRevenue": 213900000,
+      "categoryIds": [
+        "g2",
+        "g4"
+      ],
+      "productionCompanyIds": [
+        "p2"
+      ],
+      "status": "published",
+      "id": "m5"
+    },
+    {
+      "title": "Gladiator",
+      "releaseDate": "2000-05-05",
+      "runtimeMinutes": 155,
+      "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png",
+      "trailerUrl": "https://www.youtube.com/embed/owK1qxDselE",
+      "director": "Ridley Scott",
+      "contentRating": "R",
+      "boxOfficeRevenue": 460500000,
+      "categoryIds": [
+        "g1",
+        "g2"
+      ],
+      "productionCompanyIds": [
+        "p4"
+      ],
+      "status": "published",
+      "id": "m6"
+    },
+    {
+      "title": "Avatar",
+      "releaseDate": "2009-12-18",
+      "runtimeMinutes": 162,
+      "description": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjEyOTYyMzUxNl5BMl5BanBnXkFtZTcwNTg0MTUzNA@@._V1_.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/5PSNL1qE6VY",
+      "director": "James Cameron",
+      "contentRating": "PG-13",
+      "boxOfficeRevenue": 2847246203,
+      "categoryIds": [
+        "g1",
+        "g3"
+      ],
+      "productionCompanyIds": [
+        "p2"
+      ],
+      "status": "published",
+      "id": "m7"
+    },
+    {
+      "title": "Jurassic Park",
+      "releaseDate": "1993-06-11",
+      "runtimeMinutes": 127,
+      "description": "A pragmatic paleontologist touring an almost complete theme park on an island in Central America is tasked with protecting a couple of kids after a power failure causes the park's cloned dinosaurs to run loose.",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e7/Jurassic_Park_poster.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/QDatC4jeWWY",
+      "director": "Steven Spielberg",
+      "contentRating": "PG-13",
+      "boxOfficeRevenue": 1029153882,
+      "categoryIds": [
+        "g1",
+        "g3",
+        "g4"
+      ],
+      "productionCompanyIds": [
+        "p4"
+      ],
+      "status": "published",
+      "id": "m8"
+    },
+    {
+      "title": "The Silence of the Lambs",
+      "releaseDate": "1991-02-14",
+      "runtimeMinutes": 118,
+      "description": "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer, a madman who skins his victims.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rplLJ2hPcOQmkFhTqUte0MkEaO2.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/W6Mm8Sbe__o",
+      "director": "Jonathan Demme",
+      "contentRating": "R",
+      "boxOfficeRevenue": 272742922,
+      "categoryIds": [
+        "g2",
+        "g4"
+      ],
+      "productionCompanyIds": [
+        "p3"
+      ],
+      "status": "published",
+      "id": "m9"
+    },
+    {
+      "title": "Blade Runner 2049",
+      "releaseDate": "2017-10-06",
+      "runtimeMinutes": 164,
+      "description": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/gCcx85zbxz4",
+      "director": "Denis Villeneuve",
+      "contentRating": "R",
+      "boxOfficeRevenue": 259239658,
+      "categoryIds": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "productionCompanyIds": [
+        "p3"
+      ],
+      "status": "published",
+      "id": "m10"
+    },
+    {
+      "title": "Avengers: Endgame",
+      "releaseDate": "2019-04-26",
+      "runtimeMinutes": 181,
+      "description": "After the devastating events of Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/TcMBFSGVi1c",
+      "director": "Anthony Russo, Joe Russo",
+      "contentRating": "PG-13",
+      "boxOfficeRevenue": 2797800564,
+      "categoryIds": [
+        "g1",
+        "g3"
+      ],
+      "productionCompanyIds": [
+        "p1",
+        "p2"
+      ],
+      "status": "published",
+      "id": "m11"
+    },
+    {
+      "title": "Fight Club",
+      "releaseDate": "1999-10-15",
+      "runtimeMinutes": 139,
+      "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/qtRKdVHc-cE",
+      "director": "David Fincher",
+      "contentRating": "R",
+      "boxOfficeRevenue": 100853753,
+      "categoryIds": [
+        "g2",
+        "g4"
+      ],
+      "productionCompanyIds": [
+        "p2"
+      ],
+      "status": "published",
+      "id": "m12"
+    },
+    {
+      "title": "Mad Max: Fury Road",
+      "releaseDate": "2015-05-15",
+      "runtimeMinutes": 120,
+      "description": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshiper, and a drifter named Max.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/hEJnMQG9ev8",
+      "director": "George Miller",
+      "contentRating": "R",
+      "boxOfficeRevenue": 374736354,
+      "categoryIds": [
+        "g1",
+        "g3"
+      ],
+      "productionCompanyIds": [
+        "p3"
+      ],
+      "status": "published",
+      "id": "m13"
+    },
+    {
+      "title": "The Shawshank Redemption",
+      "releaseDate": "1994-09-23",
+      "runtimeMinutes": 142,
+      "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/6hB3S9bIaco",
+      "director": "Frank Darabont",
+      "contentRating": "R",
+      "boxOfficeRevenue": 28341469,
+      "categoryIds": [
+        "g2"
+      ],
+      "productionCompanyIds": [
+        "p3"
+      ],
+      "status": "published",
+      "id": "m14"
+    },
+    {
+      "title": "Terminator 2: Judgment Day",
+      "releaseDate": "1991-07-03",
+      "runtimeMinutes": 137,
+      "description": "A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten year old son John from a more advanced and powerful cyborg.",
+      "posterUrl": "https://images.unsplash.com/photo-1535295972055-1c762f4483e5?w=500&auto=format&fit=crop&q=60",
+      "trailerUrl": "https://www.youtube.com/embed/CRRlbK5w8AE",
+      "director": "James Cameron",
+      "contentRating": "R",
+      "boxOfficeRevenue": 520881154,
+      "categoryIds": [
+        "g1",
+        "g3",
+        "g4"
+      ],
+      "productionCompanyIds": [
+        "p1",
+        "p3"
+      ],
+      "status": "published",
+      "id": "m15"
+    },
+    {
+      "title": "New Movie",
+      "status": "drafted",
+      "releaseDate": "2026-07-19",
+      "runtimeMinutes": 120,
+      "description": "New description",
+      "posterUrl": "",
+      "trailerUrl": "",
+      "director": "",
+      "contentRating": "PG-13",
+      "boxOfficeRevenue": 0,
+      "categoryIds": [],
+      "productionCompanyIds": [],
+      "id": "BZxWgB0thmI"
     }
   ],
-  "genres": [
-    { "id": "g1", "name": "Action" },
-    { "id": "g2", "name": "Drama" },
-    { "id": "g3", "name": "Sci-Fi" },
-    { "id": "g4", "name": "Thriller" }
+  "categories": [
+    {
+      "id": "g1",
+      "name": "Action"
+    },
+    {
+      "id": "g2",
+      "name": "Drama"
+    },
+    {
+      "id": "g3",
+      "name": "Sci-Fi"
+    },
+    {
+      "id": "g4",
+      "name": "Thriller"
+    }
   ],
   "productionCompanies": [
-    { "id": "p1", "name": "Legendary Entertainment", "country": "USA" },
-    { "id": "p2", "name": "Syncopy", "country": "UK" },
-    { "id": "p3", "name": "Village Roadshow Pictures", "country": "Australia" }
+    {
+      "id": "p1",
+      "name": "Legendary Entertainment",
+      "country": "USA"
+    },
+    {
+      "id": "p2",
+      "name": "Syncopy",
+      "country": "UK"
+    },
+    {
+      "id": "p3",
+      "name": "Village Roadshow Pictures",
+      "country": "Australia"
+    }
   ],
   "reviews": [
     {
@@ -62,20 +380,666 @@
     {
       "id": "u1",
       "username": "cinephile99",
+      "password": "password123",
+      "role": "CUSTOMER",
       "avatarUrl": "/assets/avatars/u1.jpg"
     },
     {
       "id": "u2",
       "username": "movieninja",
+      "password": "password123",
+      "role": "CUSTOMER",
       "avatarUrl": "/assets/avatars/u2.jpg"
+    },
+    {
+      "id": "admin",
+      "username": "admin",
+      "password": "password",
+      "role": "MANAGER",
+      "avatarUrl": "/assets/avatars/admin.jpg"
     }
   ],
   "castMembers": [
-    { "id": "c1", "name": "Leonardo DiCaprio", "photoUrl": "/assets/cast/leo.jpg" },
-    { "id": "c2", "name": "Keanu Reeves", "photoUrl": "/assets/cast/keanu.jpg" }
+    {
+      "id": "c1",
+      "name": "Leonardo DiCaprio",
+      "photoUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&q=80"
+    },
+    {
+      "id": "c2",
+      "name": "Brad Pitt",
+      "photoUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80"
+    },
+    {
+      "id": "c3",
+      "name": "Margot Robbie",
+      "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+    },
+    {
+      "id": "c4",
+      "name": "Tom Hardy",
+      "photoUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80"
+    },
+    {
+      "id": "c5",
+      "name": "Scarlett Johansson",
+      "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80"
+    },
+    {
+      "id": "c6",
+      "name": "Christian Bale",
+      "photoUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=200&q=80"
+    },
+    {
+      "id": "c7",
+      "name": "Morgan Freeman",
+      "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80"
+    },
+    {
+      "id": "c8",
+      "name": "Zoe Saldana",
+      "photoUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200&q=80"
+    },
+    {
+      "id": "c9",
+      "name": "Sam Worthington",
+      "photoUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&q=80"
+    },
+    {
+      "id": "c10",
+      "name": "Sigourney Weaver",
+      "photoUrl": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=200&q=80"
+    },
+    {
+      "id": "c11",
+      "name": "Jeff Goldblum",
+      "photoUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&q=80"
+    },
+    {
+      "id": "c12",
+      "name": "Laura Dern",
+      "photoUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80"
+    },
+    {
+      "id": "c13",
+      "name": "Anthony Hopkins",
+      "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+    },
+    {
+      "id": "c14",
+      "name": "Jodie Foster",
+      "photoUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80"
+    },
+    {
+      "id": "c15",
+      "name": "Harrison Ford",
+      "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80"
+    },
+    {
+      "id": "c16",
+      "name": "Ryan Gosling",
+      "photoUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=200&q=80"
+    },
+    {
+      "id": "c17",
+      "name": "Robert Downey Jr.",
+      "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80"
+    },
+    {
+      "id": "c18",
+      "name": "Chris Evans",
+      "photoUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200&q=80"
+    },
+    {
+      "id": "c19",
+      "name": "Edward Norton",
+      "photoUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&q=80"
+    },
+    {
+      "id": "c20",
+      "name": "Charlize Theron",
+      "photoUrl": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=200&q=80"
+    },
+    {
+      "id": "c21",
+      "name": "Tom Hanks",
+      "photoUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&q=80"
+    },
+    {
+      "id": "c22",
+      "name": "Tim Robbins",
+      "photoUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80"
+    },
+    {
+      "id": "c23",
+      "name": "Arnold Schwarzenegger",
+      "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+    },
+    {
+      "id": "c24",
+      "name": "Linda Hamilton",
+      "photoUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&q=80"
+    }
   ],
   "movieCast": [
-    { "id": "mc1", "movieId": "m1", "castMemberId": "c1", "role": "Dom Cobb" },
-    { "id": "mc2", "movieId": "m2", "castMemberId": "c2", "role": "Neo" }
-  ]
+    {
+      "id": "mc1",
+      "movieId": "m1",
+      "castMemberId": "c6",
+      "role": "Lead Role 16"
+    },
+    {
+      "id": "mc2",
+      "movieId": "m1",
+      "castMemberId": "c19",
+      "role": "Lead Role 34"
+    },
+    {
+      "id": "mc3",
+      "movieId": "m1",
+      "castMemberId": "c1",
+      "role": "Lead Role 49"
+    },
+    {
+      "id": "mc4",
+      "movieId": "m2",
+      "castMemberId": "c24",
+      "role": "Lead Role 73"
+    },
+    {
+      "id": "mc5",
+      "movieId": "m2",
+      "castMemberId": "c1",
+      "role": "Lead Role 63"
+    },
+    {
+      "id": "mc6",
+      "movieId": "m2",
+      "castMemberId": "c8",
+      "role": "Lead Role 63"
+    },
+    {
+      "id": "mc7",
+      "movieId": "m3",
+      "castMemberId": "c20",
+      "role": "Lead Role 26"
+    },
+    {
+      "id": "mc8",
+      "movieId": "m3",
+      "castMemberId": "c19",
+      "role": "Lead Role 4"
+    },
+    {
+      "id": "mc9",
+      "movieId": "m3",
+      "castMemberId": "c4",
+      "role": "Lead Role 79"
+    },
+    {
+      "id": "mc10",
+      "movieId": "m4",
+      "castMemberId": "c7",
+      "role": "Lead Role 52"
+    },
+    {
+      "id": "mc11",
+      "movieId": "m4",
+      "castMemberId": "c8",
+      "role": "Lead Role 53"
+    },
+    {
+      "id": "mc12",
+      "movieId": "m4",
+      "castMemberId": "c3",
+      "role": "Lead Role 34"
+    },
+    {
+      "id": "mc13",
+      "movieId": "m5",
+      "castMemberId": "c19",
+      "role": "Lead Role 1"
+    },
+    {
+      "id": "mc14",
+      "movieId": "m5",
+      "castMemberId": "c15",
+      "role": "Lead Role 58"
+    },
+    {
+      "id": "mc15",
+      "movieId": "m5",
+      "castMemberId": "c24",
+      "role": "Lead Role 63"
+    },
+    {
+      "id": "mc16",
+      "movieId": "m6",
+      "castMemberId": "c3",
+      "role": "Lead Role 29"
+    },
+    {
+      "id": "mc17",
+      "movieId": "m6",
+      "castMemberId": "c4",
+      "role": "Lead Role 83"
+    },
+    {
+      "id": "mc18",
+      "movieId": "m6",
+      "castMemberId": "c23",
+      "role": "Lead Role 34"
+    },
+    {
+      "id": "mc19",
+      "movieId": "m7",
+      "castMemberId": "c11",
+      "role": "Lead Role 72"
+    },
+    {
+      "id": "mc20",
+      "movieId": "m7",
+      "castMemberId": "c2",
+      "role": "Lead Role 13"
+    },
+    {
+      "id": "mc21",
+      "movieId": "m7",
+      "castMemberId": "c1",
+      "role": "Lead Role 7"
+    },
+    {
+      "id": "mc22",
+      "movieId": "m8",
+      "castMemberId": "c12",
+      "role": "Lead Role 40"
+    },
+    {
+      "id": "mc23",
+      "movieId": "m8",
+      "castMemberId": "c3",
+      "role": "Lead Role 2"
+    },
+    {
+      "id": "mc24",
+      "movieId": "m8",
+      "castMemberId": "c19",
+      "role": "Lead Role 52"
+    },
+    {
+      "id": "mc25",
+      "movieId": "m9",
+      "castMemberId": "c5",
+      "role": "Lead Role 59"
+    },
+    {
+      "id": "mc26",
+      "movieId": "m9",
+      "castMemberId": "c12",
+      "role": "Lead Role 78"
+    },
+    {
+      "id": "mc27",
+      "movieId": "m9",
+      "castMemberId": "c24",
+      "role": "Lead Role 52"
+    },
+    {
+      "id": "mc28",
+      "movieId": "m10",
+      "castMemberId": "c3",
+      "role": "Lead Role 75"
+    },
+    {
+      "id": "mc29",
+      "movieId": "m10",
+      "castMemberId": "c16",
+      "role": "Lead Role 45"
+    },
+    {
+      "id": "mc30",
+      "movieId": "m10",
+      "castMemberId": "c20",
+      "role": "Lead Role 12"
+    },
+    {
+      "id": "mc31",
+      "movieId": "m11",
+      "castMemberId": "c2",
+      "role": "Lead Role 31"
+    },
+    {
+      "id": "mc32",
+      "movieId": "m11",
+      "castMemberId": "c11",
+      "role": "Lead Role 71"
+    },
+    {
+      "id": "mc33",
+      "movieId": "m11",
+      "castMemberId": "c3",
+      "role": "Lead Role 1"
+    },
+    {
+      "id": "mc34",
+      "movieId": "m12",
+      "castMemberId": "c23",
+      "role": "Lead Role 46"
+    },
+    {
+      "id": "mc35",
+      "movieId": "m12",
+      "castMemberId": "c5",
+      "role": "Lead Role 8"
+    },
+    {
+      "id": "mc36",
+      "movieId": "m12",
+      "castMemberId": "c24",
+      "role": "Lead Role 30"
+    },
+    {
+      "id": "mc37",
+      "movieId": "m13",
+      "castMemberId": "c8",
+      "role": "Lead Role 78"
+    },
+    {
+      "id": "mc38",
+      "movieId": "m13",
+      "castMemberId": "c5",
+      "role": "Lead Role 70"
+    },
+    {
+      "id": "mc39",
+      "movieId": "m13",
+      "castMemberId": "c20",
+      "role": "Lead Role 91"
+    },
+    {
+      "id": "mc40",
+      "movieId": "m14",
+      "castMemberId": "c11",
+      "role": "Lead Role 90"
+    },
+    {
+      "id": "mc41",
+      "movieId": "m14",
+      "castMemberId": "c12",
+      "role": "Lead Role 12"
+    },
+    {
+      "id": "mc42",
+      "movieId": "m14",
+      "castMemberId": "c23",
+      "role": "Lead Role 0"
+    },
+    {
+      "id": "mc43",
+      "movieId": "m15",
+      "castMemberId": "c10",
+      "role": "Lead Role 69"
+    },
+    {
+      "id": "mc44",
+      "movieId": "m15",
+      "castMemberId": "c6",
+      "role": "Lead Role 55"
+    },
+    {
+      "id": "mc45",
+      "movieId": "m15",
+      "castMemberId": "c20",
+      "role": "Lead Role 0"
+    }
+  ],
+  "ratings": [
+    {
+      "id": "rt1",
+      "movieId": "m1",
+      "userId": "admin",
+      "rating": 5
+    },
+    {
+      "id": "rt2",
+      "movieId": "m1",
+      "userId": "u2",
+      "rating": 4
+    },
+    {
+      "id": "rt3",
+      "movieId": "m1",
+      "userId": "u1",
+      "rating": 3
+    },
+    {
+      "id": "rt4",
+      "movieId": "m2",
+      "userId": "u2",
+      "rating": 3
+    },
+    {
+      "id": "rt5",
+      "movieId": "m2",
+      "userId": "u1",
+      "rating": 3
+    },
+    {
+      "id": "rt6",
+      "movieId": "m3",
+      "userId": "admin",
+      "rating": 4
+    },
+    {
+      "id": "rt7",
+      "movieId": "m3",
+      "userId": "u2",
+      "rating": 3
+    },
+    {
+      "id": "rt8",
+      "movieId": "m3",
+      "userId": "u1",
+      "rating": 4
+    },
+    {
+      "id": "rt9",
+      "movieId": "m4",
+      "userId": "u2",
+      "rating": 4
+    },
+    {
+      "id": "rt10",
+      "movieId": "m4",
+      "userId": "admin",
+      "rating": 5
+    },
+    {
+      "id": "rt11",
+      "movieId": "m4",
+      "userId": "u1",
+      "rating": 5
+    },
+    {
+      "id": "rt12",
+      "movieId": "m5",
+      "userId": "u2",
+      "rating": 3
+    },
+    {
+      "id": "rt13",
+      "movieId": "m5",
+      "userId": "admin",
+      "rating": 4
+    },
+    {
+      "id": "rt14",
+      "movieId": "m6",
+      "userId": "u1",
+      "rating": 5
+    },
+    {
+      "id": "rt15",
+      "movieId": "m6",
+      "userId": "u2",
+      "rating": 5
+    },
+    {
+      "id": "rt16",
+      "movieId": "m7",
+      "userId": "admin",
+      "rating": 3
+    },
+    {
+      "id": "rt17",
+      "movieId": "m7",
+      "userId": "u1",
+      "rating": 4
+    },
+    {
+      "id": "rt18",
+      "movieId": "m7",
+      "userId": "u2",
+      "rating": 4
+    },
+    {
+      "id": "rt19",
+      "movieId": "m8",
+      "userId": "u1",
+      "rating": 3
+    },
+    {
+      "id": "rt20",
+      "movieId": "m8",
+      "userId": "u2",
+      "rating": 3
+    },
+    {
+      "id": "rt21",
+      "movieId": "m8",
+      "userId": "admin",
+      "rating": 3
+    },
+    {
+      "id": "rt22",
+      "movieId": "m9",
+      "userId": "u1",
+      "rating": 3
+    },
+    {
+      "id": "rt23",
+      "movieId": "m9",
+      "userId": "admin",
+      "rating": 3
+    },
+    {
+      "id": "rt24",
+      "movieId": "m9",
+      "userId": "u2",
+      "rating": 4
+    },
+    {
+      "id": "rt25",
+      "movieId": "m10",
+      "userId": "admin",
+      "rating": 5
+    },
+    {
+      "id": "rt26",
+      "movieId": "m10",
+      "userId": "u2",
+      "rating": 3
+    },
+    {
+      "id": "rt27",
+      "movieId": "m10",
+      "userId": "u1",
+      "rating": 3
+    },
+    {
+      "id": "rt28",
+      "movieId": "m11",
+      "userId": "u1",
+      "rating": 3
+    },
+    {
+      "id": "rt29",
+      "movieId": "m11",
+      "userId": "admin",
+      "rating": 4
+    },
+    {
+      "id": "rt30",
+      "movieId": "m11",
+      "userId": "u2",
+      "rating": 4
+    },
+    {
+      "id": "rt31",
+      "movieId": "m12",
+      "userId": "u1",
+      "rating": 4
+    },
+    {
+      "id": "rt32",
+      "movieId": "m12",
+      "userId": "u2",
+      "rating": 4
+    },
+    {
+      "id": "rt33",
+      "movieId": "m12",
+      "userId": "admin",
+      "rating": 4
+    },
+    {
+      "id": "rt34",
+      "movieId": "m13",
+      "userId": "u2",
+      "rating": 3
+    },
+    {
+      "id": "rt35",
+      "movieId": "m13",
+      "userId": "u1",
+      "rating": 4
+    },
+    {
+      "id": "rt36",
+      "movieId": "m13",
+      "userId": "admin",
+      "rating": 5
+    },
+    {
+      "id": "rt37",
+      "movieId": "m14",
+      "userId": "u1",
+      "rating": 5
+    },
+    {
+      "id": "rt38",
+      "movieId": "m14",
+      "userId": "u2",
+      "rating": 5
+    },
+    {
+      "id": "rt39",
+      "movieId": "m15",
+      "userId": "u1",
+      "rating": 5
+    },
+    {
+      "id": "rt40",
+      "movieId": "m15",
+      "userId": "u2",
+      "rating": 4
+    },
+    {
+      "id": "rt41",
+      "movieId": "m15",
+      "userId": "admin",
+      "rating": 3
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

@@ -40,7 +40,7 @@ export function Header({ className = "", ...props }) {
 			className={`bg-origin text-text-origin border-b border-origin-subtle sticky top-0 z-50 ${className}`}
 			{...props}
 		>
-			<Container className="flex items-center justify-between h-16 gap-4">
+			<div className="flex items-center px-18 gap-20">
 				<div
 					className="flex items-center gap-2 font-bold text-lg select-none cursor-pointer"
 					onClick={() => navigate("/")}
@@ -49,16 +49,16 @@ export function Header({ className = "", ...props }) {
 					<span>Movies</span>
 				</div>
 
-				<nav className="hidden lg:flex gap-5">
+				<nav className="hidden lg:flex gap-8">
 					{navItems.map((item) => (
-						<NavLink
+						<Button
 							key={item.to}
 							to={item.to}
-							className={<Button variant="underlink"></Button>}
-							end={item.to === "/"}
+							variant="underlink"
+              className="text-lg py-5 w-18 px-8"
 						>
 							{item.label}
-						</NavLink>
+						</Button>
 					))}
 				</nav>
 
@@ -131,7 +131,7 @@ export function Header({ className = "", ...props }) {
 						</Button>
 					</div>
 				</div>
-			</Container>
+			</div>
 		</header>
 	);
 }

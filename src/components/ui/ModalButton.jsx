@@ -8,6 +8,7 @@ import Badge from "./Badge";
 const ModalButton = ({
 	isLoading,
 	buttonClasses,
+	buttonVariant,
 	buttonProps,
 	buttonDisabled,
 	modalClasses,
@@ -30,6 +31,7 @@ const ModalButton = ({
 				disabled={buttonDisabled}
 				className={cn(buttonClasses)}
 				onClick={() => setIsModalOpen(true)}
+				variant={buttonVariant}
 				{...buttonProps}
 			>
 				{buttonLabel}
